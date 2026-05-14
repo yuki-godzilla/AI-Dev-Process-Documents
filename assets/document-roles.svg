@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI支援開発ドキュメントの役割</title>
+  <desc id="desc">開発者がプロジェクト全体とAIエージェントを制御し、プロジェクト内にREADME、仕様書、AGENTS、PROJECT_CONTEXTが配置される構成図。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2937" flood-opacity="0.14"/>
+    </filter>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrow-slate" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .base-font { font-family: 'Segoe UI', 'Noto Sans JP', sans-serif; }
+      .icon-bg { fill: currentColor; opacity: 0.12; }
+      .icon-line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-text { font-family: 'Segoe UI', 'Noto Sans JP', sans-serif; font-size: 9px; font-weight: 700; fill: currentColor; }
+      .label-bg { fill: #ffffff; stroke: #e2e8f0; }
+    </style>
+    <symbol id="icon-reader" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <circle class="icon-line" cx="18" cy="12" r="4"/>
+      <path class="icon-line" d="M10 28c1.4-5 4.1-7.5 8-7.5s6.6 2.5 8 7.5"/>
+      <path class="icon-line" d="M9 13h5M22 13h5"/>
+    </symbol>
+    <symbol id="icon-engineer" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <path class="icon-line" d="M12 14c.6-4 2.8-6 6-6s5.4 2 6 6"/>
+      <path class="icon-line" d="M11 14h14"/>
+      <circle class="icon-line" cx="18" cy="17" r="4"/>
+      <path class="icon-line" d="M9 30h18l-2-7H11z"/>
+      <path class="icon-line" d="M16 27h4"/>
+    </symbol>
+    <symbol id="icon-it-engineer" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <circle class="icon-line" cx="18" cy="10" r="3.5"/>
+      <path class="icon-line" d="M12 20c1-4 3-6 6-6s5 2 6 6"/>
+      <rect class="icon-line" x="9" y="20" width="18" height="9" rx="2"/>
+      <path class="icon-line" d="M14 24h8M17 29h2"/>
+      <path class="icon-line" d="M23 9h3v5h-3"/>
+    </symbol>
+    <symbol id="icon-ai" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <rect class="icon-line" x="10" y="10" width="16" height="16" rx="4"/>
+      <path class="icon-line" d="M14 6v4M18 6v4M22 6v4M14 26v4M18 26v4M22 26v4M6 14h4M6 18h4M6 22h4M26 14h4M26 18h4M26 22h4"/>
+      <text class="icon-text" x="18" y="21" text-anchor="middle">AI</text>
+    </symbol>
+    <symbol id="icon-review" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <rect class="icon-line" x="10" y="7" width="17" height="22" rx="3"/>
+      <path class="icon-line" d="M14 14l2 2 4-4M14 22l2 2 4-4M22 16h2M22 24h2"/>
+    </symbol>
+    <symbol id="icon-session" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <circle class="icon-line" cx="18" cy="18" r="9"/>
+      <path class="icon-line" d="M18 12v6l4 3M10 10l-3 3M26 10l3 3"/>
+    </symbol>
+    <symbol id="icon-doc" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <path class="icon-line" d="M12 7h9l5 5v17H12z"/>
+      <path class="icon-line" d="M21 7v6h5M15 18h8M15 23h8"/>
+    </symbol>
+    <symbol id="icon-spec" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <path class="icon-line" d="M11 7h15v22H11z"/>
+      <path class="icon-line" d="M15 14l2 2 4-4M15 22l2 2 4-4"/>
+      <path class="icon-line" d="M22 16h2M22 24h2"/>
+    </symbol>
+    <symbol id="icon-project" viewBox="0 0 36 36">
+      <rect class="icon-bg" x="2" y="2" width="32" height="32" rx="9"/>
+      <path class="icon-line" d="M9 13l9-5 9 5v10l-9 5-9-5z"/>
+      <path class="icon-line" d="M9 13l9 5 9-5M18 18v10"/>
+    </symbol>
+  </defs>
+
+  <rect width="1120" height="720" rx="28" fill="#f8fafc"/>
+  <rect x="32" y="32" width="1056" height="656" rx="24" fill="#ffffff" stroke="#e5e7eb"/>
+
+  <text x="560" y="76" text-anchor="middle" class="base-font" font-size="30" font-weight="700" fill="#111827">
+    AI支援開発ドキュメントの役割
+  </text>
+  <text x="560" y="110" text-anchor="middle" class="base-font" font-size="16" fill="#4b5563">
+    開発者がプロジェクト全体とAIエージェントを制御し、文書で仕様・作業ルール・継続文脈を管理する
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="148" width="210" height="100" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+    <use href="#icon-reader" x="230" y="162" width="30" height="30" color="#3730a3"/>
+    <text x="94" y="190" class="base-font" font-size="20" font-weight="700" fill="#3730a3">初見の人</text>
+    <text x="94" y="224" class="base-font" font-size="14" fill="#4338ca">READMEから全体像を知る</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="276" width="210" height="158" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+    <use href="#icon-engineer" x="230" y="290" width="30" height="30" color="#1d4ed8"/>
+    <text x="94" y="318" class="base-font" font-size="22" font-weight="700" fill="#1d4ed8">開発者</text>
+    <text x="94" y="350" class="base-font" font-size="14" fill="#2563eb">仕様を定義する</text>
+    <text x="94" y="374" class="base-font" font-size="14" fill="#2563eb">実装状況を更新する</text>
+    <text x="94" y="398" class="base-font" font-size="14" fill="#2563eb">AIへ作業を指示する</text>
+    <text x="94" y="422" class="base-font" font-size="14" fill="#2563eb">成果物を確認する</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="492" width="210" height="118" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+    <use href="#icon-ai" x="230" y="506" width="30" height="30" color="#c2410c"/>
+    <text x="94" y="534" class="base-font" font-size="20" font-weight="700" fill="#9a3412">AIエージェント</text>
+    <text x="94" y="567" class="base-font" font-size="14" fill="#c2410c">AGENTSを読む</text>
+    <text x="94" y="591" class="base-font" font-size="14" fill="#c2410c">プロジェクト内で作業する</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="304" y="148" width="532" height="452" rx="22" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>
+    <use href="#icon-project" x="784" y="166" width="32" height="32" color="#475569"/>
+    <text x="328" y="190" class="base-font" font-size="26" font-weight="700" fill="#334155">プロジェクト</text>
+    <text x="328" y="218" class="base-font" font-size="14" fill="#64748b">ドキュメントをプロジェクトの中で一元管理する</text>
+
+    <rect x="332" y="250" width="224" height="120" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+    <use href="#icon-doc" x="514" y="264" width="26" height="26" color="#1d4ed8"/>
+    <text x="354" y="286" class="base-font" font-size="19" font-weight="700" fill="#1d4ed8">README.md</text>
+    <text x="354" y="309" class="base-font" font-size="12" font-weight="700" fill="#2563eb">プロジェクト入口</text>
+    <text x="354" y="335" class="base-font" font-size="13" fill="#374151">初見向けの入口</text>
+    <text x="354" y="357" class="base-font" font-size="13" fill="#374151">目的、構成、導線を示す</text>
+
+    <rect x="584" y="250" width="224" height="120" rx="14" fill="#ffffff" stroke="#34d399" stroke-width="2"/>
+    <use href="#icon-spec" x="772" y="264" width="24" height="24" color="#047857"/>
+    <text x="606" y="284" class="base-font" font-size="14" font-weight="700" fill="#047857">Project_Specification.md</text>
+    <text x="606" y="307" class="base-font" font-size="12" fill="#047857">プロジェクト仕様書</text>
+    <text x="606" y="334" class="base-font" font-size="13" fill="#374151">レビューと引き継ぎの</text>
+    <text x="606" y="356" class="base-font" font-size="13" fill="#374151">中心資料</text>
+
+    <rect x="332" y="416" width="224" height="120" rx="14" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+    <use href="#icon-ai" x="514" y="430" width="26" height="26" color="#b45309"/>
+    <text x="354" y="452" class="base-font" font-size="19" font-weight="700" fill="#b45309">AGENTS.md</text>
+    <text x="354" y="475" class="base-font" font-size="12" font-weight="700" fill="#b45309">AI作業指示書</text>
+    <text x="354" y="501" class="base-font" font-size="13" fill="#374151">AI向けの作業指示</text>
+    <text x="354" y="523" class="base-font" font-size="13" fill="#374151">ルール、禁止事項、手順</text>
+
+    <rect x="584" y="416" width="224" height="120" rx="14" fill="#ffffff" stroke="#14b8a6" stroke-width="2"/>
+    <use href="#icon-session" x="772" y="430" width="24" height="24" color="#0f766e"/>
+    <text x="606" y="450" class="base-font" font-size="14" font-weight="700" fill="#0f766e">PROJECT_CONTEXT.md</text>
+    <text x="606" y="473" class="base-font" font-size="12" fill="#0f766e">継続コンテキスト</text>
+    <text x="606" y="500" class="base-font" font-size="13" fill="#374151">判断、進捗、次の作業を</text>
+    <text x="606" y="522" class="base-font" font-size="13" fill="#374151">次回へ引き継ぐ</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="874" y="252" width="190" height="94" rx="15" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+    <use href="#icon-it-engineer" x="1022" y="265" width="28" height="28" color="#047857"/>
+    <text x="902" y="290" class="base-font" font-size="18" font-weight="700" fill="#065f46">レビュアー</text>
+    <text x="902" y="322" class="base-font" font-size="13" fill="#047857">仕様と判断を確認する</text>
+
+    <rect x="874" y="440" width="190" height="94" rx="15" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2"/>
+    <use href="#icon-session" x="1022" y="453" width="28" height="28" color="#0f766e"/>
+    <text x="902" y="478" class="base-font" font-size="18" font-weight="700" fill="#115e59">次回セッション</text>
+    <text x="902" y="510" class="base-font" font-size="13" fill="#0f766e">文脈を引き継ぎ再開する</text>
+  </g>
+
+  <path d="M275 198 C300 199, 313 252, 327 287" fill="none" stroke="#64748b" stroke-width="2.8" marker-end="url(#arrow-slate)"/>
+
+  <path d="M275 354 C290 364, 296 378, 301 392" fill="none" stroke="#2563eb" stroke-width="3.2" marker-end="url(#arrow-blue)"/>
+  <rect class="label-bg" x="214" y="334" width="84" height="24" rx="12"/>
+  <text x="256" y="351" text-anchor="middle" class="base-font" font-size="12" fill="#2563eb">全体管理</text>
+
+  <path d="M176 435 C176 455, 176 472, 176 487" fill="none" stroke="#d97706" stroke-width="3.2" marker-end="url(#arrow-amber)"/>
+  <rect class="label-bg" x="194" y="452" width="88" height="24" rx="12"/>
+  <text x="238" y="469" text-anchor="middle" class="base-font" font-size="12" fill="#d97706">指示・確認</text>
+
+  <path d="M275 552 C294 540, 307 518, 327 491" fill="none" stroke="#d97706" stroke-width="3.2" marker-end="url(#arrow-amber)"/>
+  <rect class="label-bg" x="255" y="518" width="88" height="24" rx="12"/>
+  <text x="299" y="535" text-anchor="middle" class="base-font" font-size="12" fill="#d97706">作業実行</text>
+
+  <path d="M874 299 C852 300, 835 306, 813 315" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <path d="M874 487 C856 491, 843 493, 813 489" fill="none" stroke="#0d9488" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+</svg>

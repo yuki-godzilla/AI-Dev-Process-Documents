@@ -1,93 +1,113 @@
 # AI-Dev-Process-Documents
 
+AI 支援開発で使うプロジェクト文書のテンプレート集です。
 
+![AI支援開発ドキュメントの役割](assets/document-roles.svg)
 
-## Getting started
+開発者がプロジェクト全体と AI エージェントを制御し、文書でレビューと引き継ぎを支えます。
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+このリポジトリは、開発プロジェクトを AI と人間が継続的に扱いやすくするために、README、仕様書、AI セッション引き継ぎ、AI エージェント向け指示の標準形をまとめています。
+新しいプロジェクトを始めるとき、または既存プロジェクトのドキュメントを整理するときに、各テンプレートをコピーして利用します。
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 目的
 
-## Add your files
+AI 支援開発では、チャット上の会話だけに重要な判断や前提が残ると、次回以降の作業で文脈が失われやすくなります。
+本プロジェクトは、プロジェクトの入口、仕様、継続コンテキスト、AI への作業指示を分けて管理することで、以下を実現することを目的とします。
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+- 初見の人がプロジェクトの目的と使い方を把握しやすくする
+- 開発者、レビュアー、AI が同じ前提を参照できるようにする
+- 仕様、進捗、判断、未解決事項を継続的に保守できるようにする
+- AI エージェントが安全に作業するためのルールを明文化する
 
+## このリポジトリに含まれるもの
+
+| ファイル | 一般的な役割 | 本プロジェクトでの役割 |
+| --- | --- | --- |
+| `README.md` | 初見の読者に向けて、プロジェクトの目的、構成、使い方を示す入口 | このテンプレート集の全体像と、各文書テンプレートの使い分けを説明する |
+| `Project_Specification_Template.md` | プロジェクトの仕様、機能、使い方、実装状況、制約、設計判断を横断的にまとめ、レビューや仕様引き継ぎに使う文書 | 新しいプロジェクトで `Project_Specification.md` として利用する仕様書テンプレート |
+| `PROJECT_CONTEXT_Template.md` | AI セッション間で引き継ぐべき判断、前提、進捗、次のアクションを短く残す文書 | 新しいプロジェクトで `PROJECT_CONTEXT.md` として利用する継続コンテキストテンプレート |
+| `AGENTS_Template.md` | AI エージェントに対する作業ルール、禁止事項、参照すべき文書、変更手順を定義する文書 | 新しいプロジェクトで `AGENTS.md` として利用する AI 作業指示テンプレート |
+
+## 各文書の位置づけ
+
+### README.md
+
+`README.md` はプロジェクトの入口です。
+初めてリポジトリを開いた人が、プロジェクトの目的、利用方法、主要な資料への導線を短時間で理解できるようにします。
+
+本プロジェクトでは、この README がテンプレート集全体の案内役です。
+各テンプレートが何を担当するのか、どの順番で利用すればよいのかを説明します。
+
+### Project_Specification.md
+
+`Project_Specification.md` は、プロジェクトの現在仕様を集約し、関係者レビューや仕様引き継ぎに使う文書です。
+機能一覧、使い方、システム構成、実装状況、制約、設計判断、未解決事項など、プロジェクトを理解・レビュー・引き継ぎするための情報を横断的に管理します。
+
+本プロジェクトでは、`Project_Specification_Template.md` として提供しています。
+利用先プロジェクトではこのファイルをコピーし、`Project_Specification.md` にリネームして、プレースホルダーを実際の内容へ置き換えます。
+
+### PROJECT_CONTEXT.md
+
+`PROJECT_CONTEXT.md` は、AI 支援開発のセッションをまたいで保持したい短いコンテキストを記録する文書です。
+一時的なチャットログではなく、次回以降の AI 作業でも参照する価値がある判断、前提、進捗、既知リスク、次のアクションを残します。
+
+本プロジェクトでは、`PROJECT_CONTEXT_Template.md` として提供しています。
+利用先プロジェクトでは、AI セッション開始時に読む文書として運用し、作業後に必要な更新を反映します。
+
+### AGENTS.md
+
+`AGENTS.md` は、AI エージェントがプロジェクト内で作業するための指示書です。
+参照すべき文書、コーディング方針、ドキュメント方針、テスト方針、禁止事項、Git と作業ツリーの扱いなどを明文化します。
+
+本プロジェクトでは、`AGENTS_Template.md` として提供しています。
+利用先プロジェクトではこのファイルを `AGENTS.md` として配置し、AI が作業前に読む前提ルールとして使います。
+
+## 推奨する使い方
+
+新しいプロジェクトへ導入する場合は、次のようにテンプレートをコピーします。
+
+```text
+Project_Specification_Template.md -> Project_Specification.md
+PROJECT_CONTEXT_Template.md      -> PROJECT_CONTEXT.md
+AGENTS_Template.md               -> AGENTS.md
 ```
-cd existing_repo
-git remote add origin https://kbit-repo.net/gitlab/systest/dkc-e2e/ai-dev-process-documents.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+その後、各ファイル内の `<...>` プレースホルダーや「未記入」の項目を、対象プロジェクトの内容に置き換えます。
 
-- [ ] [Set up project integrations](https://kbit-repo.net/gitlab/systest/dkc-e2e/ai-dev-process-documents/-/settings/integrations)
+推奨する導入順は次のとおりです。
 
-## Collaborate with your team
+1. `README.md` でプロジェクトの概要と利用方法を整理する
+2. `Project_Specification.md` に仕様、機能、制約、実装状況をまとめる
+3. `AGENTS.md` に AI が守るべき作業ルールを定義する
+4. `PROJECT_CONTEXT.md` に現在の判断、進捗、次のアクションを記録する
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+## 文書更新の目安
 
-## Test and Deploy
+| 変更内容 | 更新する文書 |
+| --- | --- |
+| プロジェクトの目的、導入手順、主要リンクが変わった | `README.md` |
+| 機能、使い方、外部仕様、実装状況、設計判断が変わった | `Project_Specification.md` |
+| AI セッション間で引き継ぐべき判断、進捗、次の作業が変わった | `PROJECT_CONTEXT.md` |
+| AI に守らせる作業ルール、禁止事項、テスト方針が変わった | `AGENTS.md` |
+| レビュー、引き継ぎ、AI 作業で参照する URL が変わった | `Project_Specification.md` / `PROJECT_CONTEXT.md` / `AGENTS.md` |
 
-Use the built-in continuous integration in GitLab.
+## 運用方針
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+- 重要な判断や前提はチャットだけに残さず、該当する文書へ反映する
+- 長い詳細情報は重複させず、最も適した文書に集約してリンクする
+- レビュー、引き継ぎ、AI 作業で参照する URL は、該当文書の参考 URL 欄に記録する
+- `PROJECT_CONTEXT.md` には短く継続利用できる情報だけを残す
+- 秘匿情報、パスワード、トークン、個人情報はどの文書にも記載しない
+- テンプレートは利用先プロジェクトの実態に合わせて調整する
 
-***
+## 想定利用者
 
-# Editing this README
+- AI 支援開発を行う開発者
+- プロジェクトをレビューする担当者
+- 複数セッションにまたがって AI と開発を進めるチーム
+- 既存プロジェクトのドキュメント構成を整理したい保守担当者
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## メンテナンス
 
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+テンプレートの改善時は、各文書の役割が重複しすぎないように確認します。
+特に、仕様は `Project_Specification.md`、AI 引き継ぎ情報は `PROJECT_CONTEXT.md`、AI 作業ルールは `AGENTS.md` に集約する方針を維持します。

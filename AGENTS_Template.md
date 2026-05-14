@@ -6,6 +6,9 @@
 `AGENTS.md` は、AI に対する作業ルール、前提条件、避けるべきこと、変更手順を定義する。
 機能仕様や使い方の詳細は `Project_Specification.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
 
+This template is intentionally broad. Remove or simplify sections that are not needed for the project.
+本テンプレートは汎用的に作成しているため、プロジェクトに不要な項目は削除または簡略化してよい。
+
 ---
 
 ## 1. Project Overview / プロジェクト概要
@@ -32,6 +35,8 @@ At the start of each session, read this file together with the following documen
 - `PROJECT_CONTEXT.md`
 - `README.md`
 - Other project-specific design documents under `documents/`
+- Reference URLs listed in this file or project documents
+  本ファイルまたは関連文書に記載された参考 URL
 
 ---
 
@@ -60,6 +65,18 @@ At the start of each session, read this file together with the following documen
 - `setup/`
   - Environment setup and operational procedures
   - 環境構築および運用手順
+
+### Reference URLs / 参考URL
+
+Record stable URLs that AI agents may need to understand project rules, external systems or specifications, internal standards, review materials, or operational procedures.
+AI エージェントがプロジェクトルール、外部システムや外部仕様、社内標準、レビュー資料、運用手順を理解するために必要な安定した URL を記録する。
+
+Do not include URLs that expose secrets, tokens, personal information, or temporary session-only resources.
+秘密情報、トークン、個人情報、一時的なセッション専用 URL を含めないこと。
+
+| Name | URL | When to use | Notes |
+| --- | --- | --- | --- |
+| `<REFERENCE_NAME>` | `<REFERENCE_URL>` | `<WHEN_TO_USE>` | `<NOTES>` |
 
 ---
 
@@ -94,11 +111,11 @@ Describe the high-level architecture here.
 ここに高レベルの構成を記載する。
 
 ```text
-<USER_OR_TEST_CODE>
+<USER_OR_CALLER>
    ↓
 <PROJECT_MODULE_OR_ADAPTER>
    ↓
-<EXTERNAL_API_OR_RUNTIME>
+<EXTERNAL_SYSTEM_OR_RUNTIME>
    ↓
 <TARGET_SYSTEM>
 ```
@@ -186,6 +203,9 @@ Project-specific coding rules:
 - Avoid duplicating long detailed content across multiple documents. Link to the source document instead.
   複数文書に長い詳細を重複記載せず、詳細元へリンクする。
 
+- Keep reference URLs current when source documents, external specifications, or operational references change.
+  元資料、外部仕様、運用参照先が変わった場合は参考 URL を最新化する。
+
 - Do not include secrets, passwords, tokens, or personal information in documentation.
   秘匿情報、パスワード、トークン、個人情報を文書に記載しない。
 
@@ -232,22 +252,22 @@ Testing rules:
 
 ---
 
-## 10. Domain Usage Rules / ドメイン利用方針
+## 10. Project-Specific Usage Rules / プロジェクト固有の利用方針
 
-Describe project-specific API, domain model, or operation rules here.
-プロジェクト固有の API、ドメインモデル、操作ルールを記載する。
+Describe project-specific interfaces, domain models, data handling, tool usage, or operation rules here.
+プロジェクト固有のインターフェース、ドメインモデル、データの扱い、ツール利用、操作ルールを記載する。
 
-- Use high-level wrappers instead of direct low-level API calls when available.
-  高レベルラッパーがある場合は、低レベル API を直接呼び出さずラッパー経由で操作する。
+- Use established project helpers, adapters, or wrappers when available.
+  利用可能な既存のヘルパー、アダプター、ラッパーがある場合はそれらを優先する。
 
-- Keep low-level identifiers hidden from test or business code when practical.
-  可能な場合、低レベル識別子をテストコードや業務コードへ露出させない。
+- Keep implementation details and low-level identifiers hidden from user-facing, test, or business code when practical.
+  可能な場合、実装詳細や低レベル識別子をユーザー向けコード、テストコード、業務コードへ露出させない。
 
 Project-specific examples:
 プロジェクト固有の例:
 
-- `<DOMAIN_RULE_1>`
-- `<DOMAIN_RULE_2>`
+- `<PROJECT_USAGE_RULE_1>`
+- `<PROJECT_USAGE_RULE_2>`
 
 ---
 

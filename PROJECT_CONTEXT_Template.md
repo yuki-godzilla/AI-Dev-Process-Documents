@@ -70,6 +70,19 @@ Related core documents:
 - `README.md`
 - `<OTHER_DOCUMENT>`
 
+Reference URLs:
+参考 URL:
+
+Record URLs that are useful for the next AI session, review, or handoff.
+次回の AI セッション、レビュー、引き継ぎで参照するとよい URL を記録する。
+
+Do not include URLs that expose secrets, tokens, personal information, or temporary session-only resources.
+秘密情報、トークン、個人情報、一時的なセッション専用 URL を含めない。
+
+| Name | URL | Purpose | Last checked | Notes |
+| --- | --- | --- | --- | --- |
+| `<REFERENCE_NAME>` | `<REFERENCE_URL>` | `<PURPOSE>` | `<YYYY-MM-DD>` | `<NOTES>` |
+
 ---
 
 ## 4. Fixed Decisions / 現時点の確定事項
@@ -195,3 +208,6 @@ Use this checklist when ending a session or after making important changes.
 
 - [ ] Next actions and open questions are still accurate.
       次のアクションと未確定事項が現在状況と一致している。
+
+- [ ] Reference URLs are still useful and do not expose secrets or personal information.
+      参考 URL が現在も有用であり、秘匿情報や個人情報を含んでいない。

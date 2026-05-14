@@ -1,0 +1,9 @@
+# Keep documentation diffs stable across Windows/macOS/Linux.
+* text=auto
+
+*.md text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
