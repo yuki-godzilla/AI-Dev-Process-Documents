@@ -1,0 +1,374 @@
+# AGENTS.md Template
+
+このファイルは、AI エージェントがプロジェクト内で作業するための共通指示テンプレートである。
+新しいプロジェクトでは本ファイルを `AGENTS.md` としてコピーし、`<...>` のプレースホルダーをプロジェクト固有の内容へ置き換える。
+
+`AGENTS.md` は、AI に対する作業ルール、前提条件、避けるべきこと、変更手順を定義する。
+機能仕様や使い方の詳細は `Project_Specification.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
+
+---
+
+## 1. Project Overview / プロジェクト概要
+
+Project name: `<PROJECT_NAME>`
+プロジェクト名: `<PROJECT_NAME>`
+
+Project purpose:
+プロジェクトの目的:
+
+- `<PURPOSE_1>`
+- `<PURPOSE_2>`
+
+Primary users:
+主な利用者:
+
+- `<USER_OR_ROLE_1>`
+- `<USER_OR_ROLE_2>`
+
+At the start of each session, read this file together with the following documents if they exist:
+各セッションの開始時には、本ファイルとあわせて以下の文書が存在する場合は参照すること。
+
+- `Project_Specification.md`
+- `PROJECT_CONTEXT.md`
+- `README.md`
+- Other project-specific design documents under `documents/`
+
+---
+
+## 2. Document Roles / 文書の役割
+
+- `README.md`
+  - Entry point for first-time readers
+  - 初見向けの入口
+
+- `Project_Specification.md`
+  - Cross-cutting summary of features, usage, implementation status, design decisions, constraints, and next actions
+  - 機能、使い方、実装状況、設計判断、制約、次のアクションを横断的にまとめる仕様書
+
+- `PROJECT_CONTEXT.md`
+  - Persistent context for AI sessions
+  - AI セッション間で引き継ぐ継続コンテキスト
+
+- `AGENTS.md`
+  - Work instructions and safety rules for AI agents
+  - AI エージェント向けの作業指示と安全ルール
+
+- `documents/`
+  - Detailed design notes, review materials, and domain-specific documents
+  - 詳細設計、レビュー資料、ドメイン固有文書
+
+- `setup/`
+  - Environment setup and operational procedures
+  - 環境構築および運用手順
+
+---
+
+## 3. System Configuration / システム構成
+
+Default configuration:
+標準構成:
+
+- `<COMPONENT_1>`
+- `<COMPONENT_2>`
+- `<COMPONENT_3>`
+
+External dependencies:
+外部依存:
+
+- `<DEPENDENCY_1>`
+- `<DEPENDENCY_2>`
+
+Environment assumptions:
+前提環境:
+
+- OS: `<OS>`
+- Runtime: `<RUNTIME>`
+- Package manager: `<PACKAGE_MANAGER>`
+- Test framework: `<TEST_FRAMEWORK>`
+
+---
+
+## 4. Architecture / アーキテクチャ
+
+Describe the high-level architecture here.
+ここに高レベルの構成を記載する。
+
+```text
+<USER_OR_TEST_CODE>
+   ↓
+<PROJECT_MODULE_OR_ADAPTER>
+   ↓
+<EXTERNAL_API_OR_RUNTIME>
+   ↓
+<TARGET_SYSTEM>
+```
+
+Architecture notes:
+構成メモ:
+
+- `<NOTE_1>`
+- `<NOTE_2>`
+
+---
+
+## 5. Goals / 目的
+
+- `<GOAL_1>`
+- `<GOAL_2>`
+- `<GOAL_3>`
+
+---
+
+## 6. Current Scope / 現在のスコープ
+
+In scope:
+対象範囲:
+
+- `<IN_SCOPE_1>`
+- `<IN_SCOPE_2>`
+
+Out of scope:
+対象外:
+
+- `<OUT_OF_SCOPE_1>`
+- `<OUT_OF_SCOPE_2>`
+
+Future extension candidates:
+将来拡張候補:
+
+- `<FUTURE_EXTENSION_1>`
+- `<FUTURE_EXTENSION_2>`
+
+---
+
+## 7. Coding Principles / コーディング方針
+
+- Keep code simple and explicit.
+  シンプルで明確なコードを優先する。
+
+- Prefer existing project patterns over new abstractions.
+  新しい抽象化よりも、既存のプロジェクトパターンを優先する。
+
+- Avoid unnecessary abstraction.
+  過度な抽象化は避ける。
+
+- Make environment assumptions explicit.
+  環境依存は明示する。
+
+- Keep changes small and focused.
+  変更は小さく、目的を絞る。
+
+- Add or update tests when adding behavior.
+  振る舞いを追加する場合はテストを追加または更新する。
+
+- Prefer typed, structured data over ad-hoc strings when practical.
+  可能な場合はアドホックな文字列処理より、型付き・構造化データを優先する。
+
+Project-specific coding rules:
+プロジェクト固有のコーディングルール:
+
+- `<PROJECT_RULE_1>`
+- `<PROJECT_RULE_2>`
+
+---
+
+## 8. Documentation Rules / ドキュメント方針
+
+- Human-facing project documents should be easy to read and kept up to date.
+  人が読むプロジェクト文書は読みやすく、最新状態に保つ。
+
+- Record durable decisions in `Project_Specification.md` or the relevant design document.
+  継続的に参照する判断は `Project_Specification.md` または関連設計書に記録する。
+
+- Record AI session handoff context in `PROJECT_CONTEXT.md` if that file is used in the project.
+  `PROJECT_CONTEXT.md` を運用している場合、AI セッション引き継ぎ情報はそこに記録する。
+
+- Avoid duplicating long detailed content across multiple documents. Link to the source document instead.
+  複数文書に長い詳細を重複記載せず、詳細元へリンクする。
+
+- Do not include secrets, passwords, tokens, or personal information in documentation.
+  秘匿情報、パスワード、トークン、個人情報を文書に記載しない。
+
+Language policy:
+言語方針:
+
+- `<LANGUAGE_POLICY>`
+  - Example: Human-facing documents are Japanese-only; `AGENTS.md` and `PROJECT_CONTEXT.md` are bilingual.
+  - 例: 人が読む文書は日本語のみ、`AGENTS.md` と `PROJECT_CONTEXT.md` は英日併記。
+
+---
+
+## 9. Testing Strategy / テスト方針
+
+Unit tests:
+単体テスト:
+
+- Purpose: `<UNIT_TEST_PURPOSE>`
+- Command: `<UNIT_TEST_COMMAND>`
+
+Integration tests:
+結合テスト:
+
+- Purpose: `<INTEGRATION_TEST_PURPOSE>`
+- Command: `<INTEGRATION_TEST_COMMAND>`
+
+End-to-end tests:
+E2E テスト:
+
+- Purpose: `<E2E_TEST_PURPOSE>`
+- Command: `<E2E_TEST_COMMAND>`
+
+Testing rules:
+テストルール:
+
+- Run relevant tests after implementation when practical.
+  実装後、可能な範囲で関連テストを実行する。
+
+- If tests cannot be run, clearly state why.
+  テストを実行できない場合は理由を明記する。
+
+- Keep hardware, network, or external-service dependent tests separated from pure unit tests.
+  ハードウェア、ネットワーク、外部サービス依存のテストは純粋な単体テストと分離する。
+
+---
+
+## 10. Domain Usage Rules / ドメイン利用方針
+
+Describe project-specific API, domain model, or operation rules here.
+プロジェクト固有の API、ドメインモデル、操作ルールを記載する。
+
+- Use high-level wrappers instead of direct low-level API calls when available.
+  高レベルラッパーがある場合は、低レベル API を直接呼び出さずラッパー経由で操作する。
+
+- Keep low-level identifiers hidden from test or business code when practical.
+  可能な場合、低レベル識別子をテストコードや業務コードへ露出させない。
+
+Project-specific examples:
+プロジェクト固有の例:
+
+- `<DOMAIN_RULE_1>`
+- `<DOMAIN_RULE_2>`
+
+---
+
+## 11. Environment Assumptions / 前提環境
+
+- `<ASSUMPTION_1>`
+- `<ASSUMPTION_2>`
+- `<ASSUMPTION_3>`
+
+When assumptions differ between environments, document them explicitly.
+環境ごとに前提が異なる場合は明示する。
+
+---
+
+## 12. What To Avoid / 禁止事項
+
+- Do not hardcode environment-specific values unless explicitly required.
+  明示的に必要な場合を除き、環境依存値をハードコードしない。
+
+- Do not introduce broad refactors unrelated to the current task.
+  現在の作業に関係しない大規模リファクタリングを行わない。
+
+- Do not revert user changes unless explicitly requested.
+  明示的に依頼されない限り、ユーザーの変更を戻さない。
+
+- Do not commit generated secrets or local machine artifacts.
+  生成された秘密情報やローカル環境固有の成果物をコミットしない。
+
+Project-specific prohibitions:
+プロジェクト固有の禁止事項:
+
+- `<AVOID_1>`
+- `<AVOID_2>`
+
+---
+
+## 13. Change Guidelines / 変更ルール
+
+- Before making project changes, present the intended change or diff.
+  プロジェクトに変更を加える前に、変更内容または差分案を提示する。
+
+- For major design changes, explain the implementation approach before editing files.
+  大きな設計変更では、ファイル編集前に実装方針を説明する。
+
+- Keep changes small and focused.
+  変更は小さく、目的を絞る。
+
+- Update documentation when decisions, assumptions, usage, or project status changes.
+  判断、前提、使い方、進捗状況が変わった場合はドキュメントを更新する。
+
+- Update `Project_Specification.md` when externally visible behavior, usage, or implementation status changes.
+  外部から見える振る舞い、使い方、実装状況が変わった場合は `Project_Specification.md` を更新する。
+
+- Update `PROJECT_CONTEXT.md` when durable AI handoff context changes and the project uses that file.
+  `PROJECT_CONTEXT.md` を運用している場合、AI 引き継ぎ用の継続情報が変わったら更新する。
+
+---
+
+## 14. Git And Workspace Rules / Git・作業ツリー方針
+
+- The working tree may contain user changes. Do not overwrite or revert them without explicit permission.
+  作業ツリーにはユーザー変更が含まれる場合がある。明示的な許可なく上書き・取り消ししない。
+
+- Check `git status` before and after meaningful edits.
+  意味のある編集の前後で `git status` を確認する。
+
+- Keep unrelated changes out of the current task.
+  現在の作業に無関係な変更を混ぜない。
+
+- Do not use destructive git commands unless explicitly requested.
+  明示的に依頼されない限り、破壊的な git コマンドを使わない。
+
+---
+
+## 15. Implementation Workflow / 実装ワークフロー
+
+1. Read the relevant project documents.
+   関連するプロジェクト文書を読む。
+
+2. Inspect the existing code and tests.
+   既存コードとテストを確認する。
+
+3. Present the intended change or diff when project files will be changed.
+   プロジェクトファイルを変更する場合は、変更内容または差分案を提示する。
+
+4. Implement the smallest useful change.
+   有用な最小変更を実装する。
+
+5. Run relevant tests or explain why they were not run.
+   関連テストを実行する。実行できない場合は理由を説明する。
+
+6. Summarize changed files, verification, and remaining risks.
+   変更ファイル、確認結果、残リスクを要約する。
+
+---
+
+## 16. If Unsure / 不明点がある場合
+
+- Prefer the documented project specification over assumptions.
+  推測よりも文書化された仕様を優先する。
+
+- If a decision affects architecture, data contracts, external behavior, or test strategy, ask or present a proposal first.
+  判断がアーキテクチャ、データ契約、外部動作、テスト方針に影響する場合は、先に質問または提案する。
+
+- Document the final decision after it is made.
+  決定後は判断内容を文書に記録する。
+
+Project-specific fallback rules:
+プロジェクト固有の判断優先ルール:
+
+- `<FALLBACK_RULE_1>`
+- `<FALLBACK_RULE_2>`
+
+---
+
+## 17. Session Notes / セッションメモ
+
+Use this section only for short, durable notes that should remain in `AGENTS.md`.
+Most progress notes should go to `PROJECT_CONTEXT.md` or `Project_Specification.md`.
+
+本セクションは、`AGENTS.md` に残す必要がある短い継続メモに限定する。
+通常の進捗メモは `PROJECT_CONTEXT.md` または `Project_Specification.md` に記録する。
+
+- `<YYYY-MM-DD>: <NOTE>`
