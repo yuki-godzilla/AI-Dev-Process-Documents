@@ -4,7 +4,7 @@
 新しいプロジェクトでは本ファイルを `AGENTS.md` としてコピーし、`<...>` のプレースホルダーをプロジェクト固有の内容へ置き換える。
 
 `AGENTS.md` は、AI に対する作業ルール、前提条件、避けるべきこと、変更手順を定義する。
-機能仕様や使い方の詳細は `Project_Specification.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
+現在仕様は `Project_Specification.md`、使い方の詳細は `README.md` やセットアップ資料、AI セッション引き継ぎ情報は `PROJECT_CONTEXT.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
 
 This template is intentionally broad. Remove or simplify sections that are not needed for the project.
 本テンプレートは汎用的に作成しているため、プロジェクトに不要な項目は削除または簡略化してよい。
@@ -47,12 +47,12 @@ At the start of each session, read this file together with the following documen
   - 初見向けの入口
 
 - `Project_Specification.md`
-  - Cross-cutting summary of features, usage, implementation status, design decisions, constraints, and next actions
-  - 機能、使い方、実装状況、設計判断、制約、次のアクションを横断的にまとめる仕様書
+  - Cross-cutting summary of current specifications, features, system configuration, external interfaces, implementation status, and verification status
+  - 現在仕様、機能、システム構成、外部インターフェース、実装状況、確認状況を横断的にまとめる仕様書
 
 - `PROJECT_CONTEXT.md`
-  - Persistent context for AI sessions
-  - AI セッション間で引き継ぐ継続コンテキスト
+  - Persistent context for AI sessions, including decision history, open questions, progress, and next actions
+  - 設計判断の履歴、未確定事項、進捗、次のアクションを含む AI セッション間の継続コンテキスト
 
 - `AGENTS.md`
   - Work instructions and safety rules for AI agents
@@ -194,8 +194,8 @@ Project-specific coding rules:
 - Human-facing project documents should be easy to read and kept up to date.
   人が読むプロジェクト文書は読みやすく、最新状態に保つ。
 
-- Record durable decisions in `Project_Specification.md` or the relevant design document.
-  継続的に参照する判断は `Project_Specification.md` または関連設計書に記録する。
+- Record durable decision history in `PROJECT_CONTEXT.md` or the relevant design document, and reflect only the current specification impact in `Project_Specification.md` when needed.
+  継続的に参照する判断履歴は `PROJECT_CONTEXT.md` または関連設計書に記録し、現在仕様への影響だけを必要に応じて `Project_Specification.md` に反映する。
 
 - Record AI session handoff context in `PROJECT_CONTEXT.md` if that file is used in the project.
   `PROJECT_CONTEXT.md` を運用している場合、AI セッション引き継ぎ情報はそこに記録する。
@@ -315,11 +315,14 @@ Project-specific prohibitions:
 - Keep changes small and focused.
   変更は小さく、目的を絞る。
 
-- Update documentation when decisions, assumptions, usage, or project status changes.
-  判断、前提、使い方、進捗状況が変わった場合はドキュメントを更新する。
+- Update documentation when decisions, assumptions, usage, specifications, or project status change.
+  判断、前提、使い方、仕様、進捗状況が変わった場合は、役割に合うドキュメントを更新する。
 
-- Update `Project_Specification.md` when externally visible behavior, usage, or implementation status changes.
-  外部から見える振る舞い、使い方、実装状況が変わった場合は `Project_Specification.md` を更新する。
+- Update `Project_Specification.md` when current specifications, externally visible behavior, interfaces, configuration, implementation status, or verification status change.
+  現在仕様、外部から見える振る舞い、インターフェース、構成、実装状況、確認状況が変わった場合は `Project_Specification.md` を更新する。
+
+- Update `README.md` or setup documents when usage, setup, or operational procedures change.
+  使い方、セットアップ、運用手順が変わった場合は `README.md` またはセットアップ資料を更新する。
 
 - Update `PROJECT_CONTEXT.md` when durable AI handoff context changes and the project uses that file.
   `PROJECT_CONTEXT.md` を運用している場合、AI 引き継ぎ用の継続情報が変わったら更新する。
@@ -386,9 +389,9 @@ Project-specific fallback rules:
 ## 17. Session Notes / セッションメモ
 
 Use this section only for short, durable notes that should remain in `AGENTS.md`.
-Most progress notes should go to `PROJECT_CONTEXT.md` or `Project_Specification.md`.
+Most progress notes should go to `PROJECT_CONTEXT.md`. Update `Project_Specification.md` only when the current specification itself changes.
 
 本セクションは、`AGENTS.md` に残す必要がある短い継続メモに限定する。
-通常の進捗メモは `PROJECT_CONTEXT.md` または `Project_Specification.md` に記録する。
+通常の進捗メモは `PROJECT_CONTEXT.md` に記録する。`Project_Specification.md` は現在仕様そのものが変わった場合に更新する。
 
 - `<YYYY-MM-DD>: <NOTE>`
