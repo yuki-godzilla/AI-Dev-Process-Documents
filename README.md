@@ -23,12 +23,12 @@ AI 支援開発では、チャット上の会話だけに重要な判断や前�
 
 | ファイル | 一般的な役割 | 本プロジェクトでの役割 |
 | --- | --- | --- |
-| `README.md` | 初見の読者に向けて、プロジェクトの目的、要件、構成、使い方を示す入口 | このテンプレート集の全体像と、各文書テンプレートの使い分けを説明する |
-| `README_Template.md` | プロジェクトの目的、要件、構成の見取り図、利用開始時の参照先を示す README のひな形 | 新しいプロジェクトで `README.md` として利用する README テンプレート |
-| `Project_Specification_Template.md` | プロジェクトの現在仕様、機能、構成、外部インターフェース、実装状況、確認状況を横断的にまとめ、レビューや仕様引き継ぎに使う文書 | 新しいプロジェクトで `Project_Specification.md` として利用する仕様書テンプレート |
-| `PROJECT_CONTEXT_Template.md` | AI セッション間で引き継ぐべき判断、前提、進捗、次のアクションを短く残す文書 | 新しいプロジェクトで `PROJECT_CONTEXT.md` として利用する継続コンテキストテンプレート |
-| `AGENTS_Template.md` | AI エージェントに対する作業ルール、禁止事項、参照すべき文書、変更手順を定義する文書 | 新しいプロジェクトで `AGENTS.md` として利用する AI 作業指示テンプレート |
-| `documents/Test_Automation_Review_Process.md` | 自動テストモジュールの要件、仕様、テストコード、テスト結果を段階的にレビューするための運用資料 | 自動テストモジュールを扱うプロジェクトで、レビュー体制のたたき台として利用する |
+| [README.md](README.md) | 初見の読者に向けて、プロジェクトの目的、要件、構成、使い方を示す入口 | このテンプレート集の全体像と、各文書テンプレートの使い分けを説明する |
+| [README_Template.md](README_Template.md) | プロジェクトの目的、要件、構成の見取り図、利用開始時の参照先を示す README のひな形 | 新しいプロジェクトで `README.md` として利用する README テンプレート |
+| [Project_Specification_Template.md](Project_Specification_Template.md) | プロジェクトの現在仕様、機能、構成、外部インターフェース、実装状況、確認状況を横断的にまとめ、レビューや仕様引き継ぎに使う文書 | 新しいプロジェクトで `Project_Specification.md` として利用する仕様書テンプレート |
+| [PROJECT_CONTEXT_Template.md](PROJECT_CONTEXT_Template.md) | AI セッション間で引き継ぐべき判断、前提、進捗、次のアクションを短く残す文書 | 新しいプロジェクトで `PROJECT_CONTEXT.md` として利用する継続コンテキストテンプレート |
+| [AGENTS_Template.md](AGENTS_Template.md) | AI エージェントに対する作業ルール、禁止事項、参照すべき文書、変更手順を定義する文書 | 新しいプロジェクトで `AGENTS.md` として利用する AI 作業指示テンプレート |
+| [documents/Test_Automation_Review_Process.md](documents/Test_Automation_Review_Process.md) | 自動テストモジュールの要件、仕様、テストコード、テスト結果を段階的にレビューするための運用資料 | 自動テストモジュールを扱うプロジェクトで、レビュー体制のたたき台として利用する |
 
 ## 各文書の位置づけ
 
