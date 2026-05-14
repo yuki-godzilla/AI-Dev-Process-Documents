@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">README向けプロジェクト構成の見取り図</title>
+  <desc id="desc">READMEを上位の入口とし、Project_Specification、AGENTS、PROJECT_CONTEXTへ導線を示す図。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1f2937" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrow-slate" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .base-font { font-family: 'Segoe UI', 'Noto Sans JP', sans-serif; }
+      .card-title { font-size: 20px; font-weight: 700; }
+      .card-subtitle { font-size: 13px; font-weight: 700; }
+      .card-text { font-size: 13px; fill: #374151; }
+      .label-bg { fill: #ffffff; stroke: #e2e8f0; }
+    </style>
+  </defs>
+
+  <rect width="960" height="420" rx="24" fill="#f8fafc"/>
+  <text x="480" y="48" text-anchor="middle" class="base-font" font-size="24" font-weight="700" fill="#111827">
+    プロジェクト構成の見取り図
+  </text>
+  <text x="480" y="76" text-anchor="middle" class="base-font" font-size="14" fill="#4b5563">
+    READMEを上位の入口にし、仕様・AI作業・引き継ぎへ導線をつなぐ
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="48" y="130" width="168" height="74" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+    <text x="72" y="164" class="base-font" font-size="18" font-weight="700" fill="#3730a3">初見の人</text>
+    <text x="72" y="188" class="base-font" font-size="13" fill="#4338ca">READMEから把握</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="48" y="250" width="168" height="74" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+    <text x="72" y="284" class="base-font" font-size="18" font-weight="700" fill="#1d4ed8">開発者</text>
+    <text x="72" y="308" class="base-font" font-size="13" fill="#2563eb">READMEと仕様書を作成</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="744" y="190" width="168" height="74" rx="14" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+    <text x="768" y="224" class="base-font" font-size="18" font-weight="700" fill="#065f46">レビュアー</text>
+    <text x="768" y="248" class="base-font" font-size="13" fill="#047857">入口と仕様を確認</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="314" y="112" width="332" height="86" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="340" y="146" class="base-font card-title" fill="#1d4ed8">README.md</text>
+    <text x="340" y="170" class="base-font card-subtitle" fill="#2563eb">上位の入口・要件整理</text>
+    <text x="340" y="190" class="base-font card-text">目的、要件、対象範囲、主要文書への導線</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="314" y="230" width="332" height="86" rx="14" fill="#ffffff" stroke="#34d399" stroke-width="2"/>
+    <text x="340" y="264" class="base-font card-title" fill="#047857">Project_Specification.md</text>
+    <text x="340" y="288" class="base-font card-subtitle" fill="#047857">詳細な現在仕様</text>
+    <text x="340" y="308" class="base-font card-text">機能、構成、外部I/F、実装状況、確認状況</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="280" y="348" width="188" height="54" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+    <text x="304" y="381" class="base-font" font-size="17" font-weight="700" fill="#b45309">AGENTS.md</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="492" y="348" width="220" height="54" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="2"/>
+    <text x="516" y="381" class="base-font" font-size="16" font-weight="700" fill="#0f766e">PROJECT_CONTEXT.md</text>
+  </g>
+
+  <path d="M218 166 C250 164, 282 156, 309 154" fill="none" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow-slate)"/>
+  <path d="M218 272 C252 242, 282 199, 309 176" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrow-blue)"/>
+  <path d="M218 294 C252 292, 282 270, 309 263" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrow-blue)"/>
+  <path d="M480 200 C480 210, 480 218, 480 226" fill="none" stroke="#059669" stroke-width="2.8" marker-end="url(#arrow-green)"/>
+  <path d="M480 318 C454 331, 424 341, 390 346" fill="none" stroke="#d97706" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+  <path d="M520 318 C542 331, 568 341, 594 346" fill="none" stroke="#0d9488" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+  <path d="M742 222 C710 202, 680 173, 651 157" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+  <path d="M742 238 C709 259, 680 277, 651 279" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arrow-green)"/>
+
+  <rect class="label-bg" x="232" y="126" width="62" height="24" rx="12"/>
+  <text x="263" y="143" text-anchor="middle" class="base-font" font-size="12" fill="#64748b">読む</text>
+  <rect class="label-bg" x="238" y="244" width="62" height="24" rx="12"/>
+  <text x="269" y="261" text-anchor="middle" class="base-font" font-size="12" fill="#2563eb">作成</text>
+  <rect class="label-bg" x="656" y="196" width="76" height="24" rx="12"/>
+  <text x="694" y="213" text-anchor="middle" class="base-font" font-size="12" fill="#059669">レビュー</text>
+</svg>

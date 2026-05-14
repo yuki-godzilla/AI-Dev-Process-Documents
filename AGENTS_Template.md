@@ -321,6 +321,9 @@ Project-specific prohibitions:
 - Update `Project_Specification.md` when current specifications, externally visible behavior, interfaces, configuration, implementation status, or verification status change.
   現在仕様、外部から見える振る舞い、インターフェース、構成、実装状況、確認状況が変わった場合は `Project_Specification.md` を更新する。
 
+- Maintain `Project_Specification.md` alongside implementation, testing, and verification work instead of treating it as a final-only cleanup task.
+  `Project_Specification.md` は最後にまとめて後回しにせず、実装、テスト、確認作業と並行してメンテする。
+
 - Update `README.md` or setup documents when usage, setup, or operational procedures change.
   使い方、セットアップ、運用手順が変わった場合は `README.md` またはセットアップ資料を更新する。
 
@@ -359,10 +362,13 @@ Project-specific prohibitions:
 4. Implement the smallest useful change.
    有用な最小変更を実装する。
 
-5. Run relevant tests or explain why they were not run.
+5. Maintain `Project_Specification.md` in parallel when current specifications, externally visible behavior, interfaces, configuration, implementation status, or verification status change.
+   現在仕様、外部から見える振る舞い、インターフェース、構成、実装状況、確認状況が変わる場合は、実装作業と並行して `Project_Specification.md` をメンテする。
+
+6. Run relevant tests or explain why they were not run.
    関連テストを実行する。実行できない場合は理由を説明する。
 
-6. Summarize changed files, verification, and remaining risks.
+7. Summarize changed files, verification, and remaining risks.
    変更ファイル、確認結果、残リスクを要約する。
 
 ---
