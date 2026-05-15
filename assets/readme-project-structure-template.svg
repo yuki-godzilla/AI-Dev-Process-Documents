@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
   <title id="title">README向けプロジェクト構成の見取り図</title>
-  <desc id="desc">READMEを上位の入口とし、Project_Specification、AGENTS、PROJECT_CONTEXTへ導線を示す図。</desc>
+  <desc id="desc">READMEを要件定義兼入口とし、Project_Specification、AGENTS、PROJECT_CONTEXTへ導線を示す図。</desc>
   <defs>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1f2937" flood-opacity="0.12"/>
@@ -34,7 +34,7 @@
     プロジェクト構成の見取り図
   </text>
   <text x="480" y="76" text-anchor="middle" class="base-font" font-size="14" fill="#4b5563">
-    READMEを上位の入口にし、仕様・AI作業・引き継ぎへ導線をつなぐ
+    READMEを要件定義兼入口にし、仕様・AI作業・引き継ぎへ導線をつなぐ
   </text>
 
   <g filter="url(#shadow)">
@@ -58,8 +58,8 @@
   <g filter="url(#shadow)">
     <rect x="314" y="112" width="332" height="86" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
     <text x="340" y="146" class="base-font card-title" fill="#1d4ed8">README.md</text>
-    <text x="340" y="170" class="base-font card-subtitle" fill="#2563eb">上位の入口・要件整理</text>
-    <text x="340" y="190" class="base-font card-text">目的、要件、対象範囲、主要文書への導線</text>
+    <text x="340" y="170" class="base-font card-subtitle" fill="#2563eb">要件定義兼入口</text>
+    <text x="340" y="190" class="base-font card-text">目的、要件、対象範囲を定義し、主要文書へ導線</text>
   </g>
 
   <g filter="url(#shadow)">

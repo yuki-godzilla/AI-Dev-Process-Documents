@@ -4,7 +4,7 @@
 新しいプロジェクトでは本ファイルを `AGENTS.md` としてコピーし、`<...>` のプレースホルダーをプロジェクト固有の内容へ置き換える。
 
 `AGENTS.md` は、AI に対する作業ルール、前提条件、避けるべきこと、変更手順を定義する。
-現在仕様は `Project_Specification.md`、使い方の詳細は `README.md` やセットアップ資料、AI セッション引き継ぎ情報は `PROJECT_CONTEXT.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
+上位の目的、要件、対象範囲、主要文書への導線は `README.md`、現在仕様は `Project_Specification.md`、使い方の詳細は `README.md` やセットアップ資料、AI セッション引き継ぎ情報は `PROJECT_CONTEXT.md` に記載し、本ファイルには AI が安全に作業するための指示を中心に記載する。
 
 This template is intentionally broad. Remove or simplify sections that are not needed for the project.
 本テンプレートは汎用的に作成しているため、プロジェクトに不要な項目は削除または簡略化してよい。
@@ -43,8 +43,8 @@ At the start of each session, read this file together with the following documen
 ## 2. Document Roles / 文書の役割
 
 - `README.md`
-  - Entry point for first-time readers
-  - 初見向けの入口
+  - Requirements definition and entry point for first-time readers
+  - 要件定義兼初見向けの入口
 
 - `Project_Specification.md`
   - Cross-cutting summary of current specifications, features, system configuration, external interfaces, implementation status, and verification status
@@ -324,8 +324,11 @@ Project-specific prohibitions:
 - Maintain `Project_Specification.md` alongside implementation, testing, and verification work instead of treating it as a final-only cleanup task.
   `Project_Specification.md` は最後にまとめて後回しにせず、実装、テスト、確認作業と並行してメンテする。
 
-- Update `README.md` or setup documents when usage, setup, or operational procedures change.
-  使い方、セットアップ、運用手順が変わった場合は `README.md` またはセットアップ資料を更新する。
+- Update `README.md` when high-level purpose, requirements, scope, or entry links change.
+  上位の目的、要件、対象範囲、主要文書への導線が変わった場合は `README.md` を更新する。
+
+- Update `README.md` or setup documents when detailed setup or operational procedures change.
+  詳細なセットアップ、運用手順が変わった場合は `README.md` またはセットアップ資料を更新する。
 
 - Update `PROJECT_CONTEXT.md` when durable AI handoff context changes and the project uses that file.
   `PROJECT_CONTEXT.md` を運用している場合、AI 引き継ぎ用の継続情報が変わったら更新する。

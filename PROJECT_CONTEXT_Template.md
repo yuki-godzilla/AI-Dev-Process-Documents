@@ -4,7 +4,7 @@
 新しいプロジェクトでは本ファイルを `PROJECT_CONTEXT.md` としてコピーし、`<...>` のプレースホルダーをプロジェクト固有の内容へ置き換える。
 
 `PROJECT_CONTEXT.md` は一時的なチャットログではなく、次回以降の AI セッションでも参照する価値がある判断、前提、進捗、未解決事項、次のアクションを短く記録する。
-現在仕様や機能の横断整理は `Project_Specification.md`、使い方の詳細は `README.md` やセットアップ資料に記載し、本ファイルには作業継続に必要な要約だけを残す。
+上位の目的、要件、対象範囲、主要文書への導線は `README.md`、現在仕様や機能の横断整理は `Project_Specification.md`、使い方の詳細は `README.md` やセットアップ資料に記載し、本ファイルには作業継続に必要な要約だけを残す。
 
 ---
 
@@ -35,8 +35,11 @@ It stores current decisions, assumptions, progress, known issues, and next actio
 - Put cross-cutting current specifications and feature descriptions in `Project_Specification.md`.
   横断的な現在仕様と機能説明は `Project_Specification.md` に記載する。
 
-- Put usage, setup, and operational procedures in `README.md` or setup documents.
-  使い方、セットアップ、運用手順は `README.md` またはセットアップ資料に記載する。
+- Put high-level purpose, requirements, scope, and entry links in `README.md`.
+  上位の目的、要件、対象範囲、主要文書への導線は `README.md` に記載する。
+
+- Put detailed setup and operational procedures in `README.md` or setup documents.
+  詳細なセットアップ、運用手順は `README.md` またはセットアップ資料に記載する。
 
 - Put detailed design notes in the relevant document under `documents/`.
   詳細設計は `documents/` 配下の関連文書に記載する。
@@ -200,8 +203,11 @@ Use this checklist when ending a session or after making important changes.
 - [ ] `Project_Specification.md` is updated if current specifications, features, interfaces, configuration, implementation status, or verification status changed.
       現在仕様、機能、インターフェース、構成、実装状況、確認状況が変わった場合、`Project_Specification.md` を更新した。
 
-- [ ] `README.md` or setup documents are updated if usage, setup, or operational procedures changed.
-      使い方、セットアップ、運用手順が変わった場合、`README.md` またはセットアップ資料を更新した。
+- [ ] `README.md` is updated if high-level purpose, requirements, scope, or entry links changed.
+      上位の目的、要件、対象範囲、主要文書への導線が変わった場合、`README.md` を更新した。
+
+- [ ] `README.md` or setup documents are updated if detailed setup or operational procedures changed.
+      詳細なセットアップ、運用手順が変わった場合、`README.md` またはセットアップ資料を更新した。
 
 - [ ] Relevant detailed design documents are updated if detailed behavior changed.
       詳細な振る舞いが変わった場合、関連する詳細設計書を更新した。
