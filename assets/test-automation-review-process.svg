@@ -41,7 +41,7 @@
     <rect x="70" y="142" width="198" height="82" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
     <text x="96" y="176" class="base-font" font-size="20" font-weight="700" fill="#1d4ed8">開発者</text>
     <text x="96" y="198" class="base-font small" fill="#2563eb">要件・仕様を作成</text>
-    <text x="96" y="216" class="base-font small" fill="#2563eb">コード・証跡を作成</text>
+    <text x="96" y="216" class="base-font small" fill="#2563eb">コード・エビデンス作成</text>
   </g>
 
   <g filter="url(#shadow)">
@@ -109,10 +109,10 @@
     <text x="1038" y="202" text-anchor="middle" class="base-font stage" fill="#b45309">レビュー</text>
     <text x="1038" y="254" text-anchor="middle" class="base-font target" fill="#b45309">テスト結果</text>
     <text x="1038" y="310" text-anchor="middle" class="base-font body" fill="#374151">OK / NG</text>
-    <text x="1038" y="332" text-anchor="middle" class="base-font body" fill="#374151">画像</text>
-    <text x="1038" y="354" text-anchor="middle" class="base-font body" fill="#374151">ログ</text>
-    <text x="1038" y="398" text-anchor="middle" class="base-font small" fill="#6b7280">対象:</text>
-    <text x="1038" y="422" text-anchor="middle" class="base-font small" fill="#6b7280">証跡・CI結果</text>
+    <text x="1038" y="332" text-anchor="middle" class="base-font body" fill="#374151">スクリーンショット</text>
+    <text x="1038" y="354" text-anchor="middle" class="base-font body" fill="#374151">ログ・出力</text>
+    <text x="1038" y="398" text-anchor="middle" class="base-font small" fill="#6b7280">エビデンスから</text>
+    <text x="1038" y="422" text-anchor="middle" class="base-font small" fill="#6b7280">確からしさ確認</text>
   </g>
 
   <path d="M502 298 L518 298" fill="none" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow-slate)"/>
