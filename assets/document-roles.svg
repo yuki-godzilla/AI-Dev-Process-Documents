@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc">
   <title id="title">AI支援開発ドキュメントの役割</title>
-  <desc id="desc">開発者がGitリポジトリやモジュール単位のプロジェクト内に要件定義兼入口としてREADMEを作成し、Project_Specificationとあわせてレビュアーがレビューする。初見の人はREADMEを見てプロジェクトを把握する構成図。</desc>
+  <desc id="desc">開発者がGitリポジトリやモジュール単位のプロジェクト内に要件定義兼入口としてREADMEを作成し、Project_Specificationとあわせてレビュアーがレビューする。CodexなどのAIはAGENTS.md、Claude CodeはCLAUDE.mdを入口に共通ルールを参照し、初見の人はREADMEを見てプロジェクトを把握する構成図。</desc>
   <defs>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2937" flood-opacity="0.14"/>
@@ -88,6 +88,7 @@
   </defs>
 
   <rect width="1120" height="720" rx="28" fill="#f8fafc"/>
+  <g transform="translate(33.6 21.6) scale(0.94)">
   <rect x="32" y="32" width="1056" height="656" rx="24" fill="#ffffff" stroke="#e5e7eb"/>
 
   <text x="560" y="76" text-anchor="middle" class="base-font" font-size="30" font-weight="700" fill="#111827">
@@ -115,11 +116,12 @@
   </g>
 
   <g filter="url(#shadow)">
-    <rect x="64" y="492" width="210" height="118" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+    <rect x="64" y="492" width="210" height="140" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
     <use href="#icon-ai" x="230" y="506" width="30" height="30" color="#c2410c"/>
     <text x="94" y="534" class="base-font" font-size="20" font-weight="700" fill="#9a3412">AIエージェント</text>
-    <text x="94" y="567" class="base-font" font-size="14" fill="#c2410c">AGENTSを読む</text>
-    <text x="94" y="591" class="base-font" font-size="14" fill="#c2410c">対象リポジトリ内で作業する</text>
+    <text x="94" y="564" class="base-font" font-size="12" fill="#c2410c">AGENTS.md / CLAUDE.md</text>
+    <text x="94" y="587" class="base-font" font-size="13" fill="#c2410c">共通ルールを参照する</text>
+    <text x="94" y="612" class="base-font" font-size="13" fill="#c2410c">対象リポジトリ内で作業する</text>
   </g>
 
   <g filter="url(#shadow)">
@@ -146,9 +148,9 @@
 
     <rect x="332" y="516" width="224" height="88" rx="14" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
     <use href="#icon-ai" x="514" y="530" width="26" height="26" color="#b45309"/>
-    <text x="354" y="552" class="base-font" font-size="19" font-weight="700" fill="#b45309">AGENTS.md</text>
-    <text x="354" y="575" class="base-font" font-size="12" font-weight="700" fill="#b45309">AI作業指示書</text>
-    <text x="354" y="596" class="base-font" font-size="13" fill="#374151">AI向けの作業ルール</text>
+    <text x="354" y="548" class="base-font" font-size="15" font-weight="700" fill="#b45309">AGENTS.md</text>
+    <text x="354" y="568" class="base-font" font-size="15" font-weight="700" fill="#b45309">CLAUDE.md</text>
+    <text x="354" y="590" class="base-font" font-size="12" fill="#374151">共通AIルールへの入口</text>
 
     <rect x="584" y="516" width="224" height="88" rx="14" fill="#ffffff" stroke="#14b8a6" stroke-width="2"/>
     <use href="#icon-session" x="772" y="530" width="24" height="24" color="#0f766e"/>
@@ -190,4 +192,5 @@
   <rect class="label-bg" x="790" y="332" width="80" height="24" rx="12"/>
   <text x="830" y="349" text-anchor="middle" class="base-font" font-size="12" fill="#059669">レビュー</text>
   <path d="M874 487 C856 501, 843 516, 813 529" fill="none" stroke="#0d9488" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+  </g>
 </svg>

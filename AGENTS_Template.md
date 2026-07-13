@@ -34,6 +34,8 @@ At the start of each session, read this file together with the following documen
 - `Project_Specification.md`
 - `PROJECT_CONTEXT.md`
 - `README.md`
+- `CLAUDE.md` if Claude Code is used in the project
+  Claude Code を使用する場合は `CLAUDE.md`
 - Other project-specific design documents under `documents/`
 - Reference URLs listed in this file or project documents
   本ファイルまたは関連文書に記載された参考 URL
@@ -57,6 +59,14 @@ At the start of each session, read this file together with the following documen
 - `AGENTS.md`
   - Work instructions and safety rules for AI agents
   - AI エージェント向けの作業指示と安全ルール
+
+- `CLAUDE.md`
+  - Claude Code project entry point and tool-specific supplements
+  - Claude Code 向けの作業入口とツール固有の補足
+
+- `documents/ai/AI_Working_Rules.md`
+  - Shared work rules for multiple AI tools when the project uses this document
+  - 複数の AI ツールで共有する作業ルール。プロジェクトで運用する場合に使用する
 
 - `documents/`
   - Detailed design notes, review materials, and domain-specific documents

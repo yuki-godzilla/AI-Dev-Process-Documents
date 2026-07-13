@@ -132,7 +132,7 @@ CLAUDE_Template.md               -> CLAUDE.md
 まず「自動テストモジュールで何を実現するのか」を明確にし、そのうえで実装、テストコード、実行結果を段階的に確認します。
 
 自動テストモジュール開発の流れとレビュー体制の詳細は `documents/Test_Automation_Development_Process.md` に記載しています。
-`README.md` には要件定義と開発・レビュー体制への入口、`Project_Specification.md` には自動テストモジュールの現在仕様、`PROJECT_CONTEXT.md` には未確定事項や次のアクション、`AGENTS.md` には AI が守るべきレビュー・実装ルールを記載します。
+`README.md` には要件定義と開発・レビュー体制への入口、`Project_Specification.md` には自動テストモジュールの現在仕様、`PROJECT_CONTEXT.md` には未確定事項や次のアクション、`AGENTS.md` と `CLAUDE.md` には AI が守るべきレビュー・実装ルールへの導線を記載します。
 
 ## 文書更新の目安
 
@@ -169,4 +169,4 @@ CLAUDE_Template.md               -> CLAUDE.md
 ## メンテナンス
 
 テンプレートの改善時は、各文書の役割が重複しすぎないように確認します。
-特に、上位の目的、要件、対象範囲、主要導線は `README.md`、現在仕様は `Project_Specification.md`、使い方は `README.md` やセットアップ資料、AI 引き継ぎ情報と未解決事項は `PROJECT_CONTEXT.md`、AI 作業ルールは `AGENTS.md` に集約する方針を維持します。
+特に、上位の目的、要件、対象範囲、主要導線は `README.md`、現在仕様は `Project_Specification.md`、使い方は `README.md` やセットアップ資料、AI 引き継ぎ情報と未解決事項は `PROJECT_CONTEXT.md`、複数ツールで共有する AI 作業ルールは `documents/ai/AI_Working_Rules.md` に集約する方針を維持します。`AGENTS.md` と `CLAUDE.md` は、それぞれの AI ツールから共通ルールへ入るための入口として扱います。

@@ -7,7 +7,7 @@
 開発者は本 README と `Project_Specification.md` を作成・更新し、レビュアーは両方を確認します。
 
 詳細な現在仕様、機能、システム構成、外部インターフェース、実装状況、確認状況は `Project_Specification.md` に記載します。
-AI セッション間の引き継ぎ情報は `PROJECT_CONTEXT.md`、AI エージェント向けの作業ルールは `AGENTS.md` に記載します。
+AI セッション間の引き継ぎ情報は `PROJECT_CONTEXT.md`、AI エージェント向けの共通作業ルールは `AGENTS.md` と `CLAUDE.md` から参照できる共通 AI ルール文書に記載します。
 
 ## 1. 目的
 
@@ -59,6 +59,7 @@ README では、初見の人が次に参照すべき場所を示します。
 | 現在仕様、機能、構成を確認する | `Project_Specification.md` |
 | セットアップや実行方法を確認する | `<SETUP_DOCUMENT_OR_SECTION>` |
 | AI 作業ルールを確認する | `AGENTS.md` |
+| Claude Code の作業入口を確認する | `CLAUDE.md` |
 | 未確定事項や次の作業を確認する | `PROJECT_CONTEXT.md` |
 
 ## 6. レビュー体制
@@ -81,7 +82,9 @@ README では、初見の人が次に参照すべき場所を示します。
 | `README.md` | 上位の目的、要件、対象範囲を定義し、主要文書への導線を示す入口 |
 | `Project_Specification.md` | 現在仕様、機能、構成、外部インターフェース、実装状況、確認状況 |
 | `PROJECT_CONTEXT.md` | AI セッション間で引き継ぐ判断、進捗、未解決事項、次のアクション |
-| `AGENTS.md` | AI エージェント向けの作業指示と安全ルール |
+| `AGENTS.md` | Codex などの AI エージェント向けの作業指示と安全ルール |
+| `CLAUDE.md` | Claude Code 向けの作業入口とツール固有の補足 |
+| `documents/ai/AI_Working_Rules.md` | Codex、Claude Code などで共有する共通 AI ルール |
 | `<OTHER_DOCUMENT>` | `<ROLE>` |
 
 ## 8. メンテナンス方針
@@ -90,4 +93,6 @@ README では、初見の人が次に参照すべき場所を示します。
 - 現在仕様、機能、構成、外部インターフェース、実装状況、確認状況が変わった場合は `Project_Specification.md` を更新する。
 - AI セッション間で引き継ぐ判断、進捗、未解決事項、次の作業が変わった場合は `PROJECT_CONTEXT.md` を更新する。
 - AI に守らせる作業ルール、禁止事項、テスト方針が変わった場合は `AGENTS.md` を更新する。
+- Claude Code の作業入口やツール固有の補足が変わった場合は `CLAUDE.md` を更新する。
+- Codex、Claude Code などで共有する作業ルールが変わった場合は共通 AI ルール文書を更新する。
 - 秘匿情報、パスワード、トークン、個人情報はどの文書にも記載しない。

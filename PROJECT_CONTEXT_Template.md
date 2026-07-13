@@ -72,8 +72,10 @@ Related core documents:
 主要関連文書:
 
 - `AGENTS.md`
+- `CLAUDE.md` (if Claude Code is used)
 - `Project_Specification.md`
 - `README.md`
+- `documents/ai/AI_Working_Rules.md` (if shared AI rules are used)
 - `<OTHER_DOCUMENT>`
 
 Reference URLs:

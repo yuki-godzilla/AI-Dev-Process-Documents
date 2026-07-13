@@ -257,6 +257,8 @@ flowchart TB
 | `Project_Specification.md` | 機能、実装状況、確認状況の横断まとめ |
 | `PROJECT_CONTEXT.md` | AI セッション引き継ぎ用の継続コンテキスト |
 | `AGENTS.md` | AI エージェント向けの作業指示と安全ルール |
+| `CLAUDE.md` | Claude Code 向けの作業入口とツール固有の補足 |
+| `documents/ai/AI_Working_Rules.md` | 複数の AI ツールで共有する作業ルール |
 | `<OTHER_DOCUMENT>` | `<ROLE>` |
 
 ### 10.2 参考URL
