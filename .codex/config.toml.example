@@ -1,0 +1,32 @@
+# Codex project configuration example.
+# Keep personal settings in ~/.codex/config.toml.
+
+# Select a model available in the local Codex environment.
+# model = "<MODEL_NAME>"
+
+# The current environment uses medium reasoning effort.
+model_reasoning_effort = "medium"
+
+# Ask before actions that require approval.
+approval_policy = "on-request"
+approvals_reviewer = "user"
+
+# Keep the project sandboxed to the workspace by default.
+sandbox_mode = "workspace-write"
+default_permissions = ":workspace"
+
+# The current environment disables web search unless explicitly enabled.
+web_search = "disabled"
+
+# Use the standard service tier unless the project requires another tier.
+service_tier = "default"
+
+[features]
+js_repl = false
+
+# Do not copy these from a personal config into a repository:
+# - notify commands and executable paths
+# - [projects.*] trust entries
+# - plugin marketplace cache paths
+# - MCP command paths and environment variables
+# - API keys, tokens, or other secrets

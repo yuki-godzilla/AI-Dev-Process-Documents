@@ -30,6 +30,12 @@ AI 支援開発では、チャット上の会話だけに重要な判断や前�
 | [Project_Specification_Template.md](Project_Specification_Template.md) | プロジェクトの現在仕様、機能、構成、外部インターフェース、実装状況、確認状況を横断的にまとめ、レビューや仕様引き継ぎに使う文書 | 新しいプロジェクトで `Project_Specification.md` として利用する仕様書テンプレート |
 | [PROJECT_CONTEXT_Template.md](PROJECT_CONTEXT_Template.md) | AI セッション間で引き継ぐべき判断、前提、進捗、次のアクションを短く残す文書 | 新しいプロジェクトで `PROJECT_CONTEXT.md` として利用する継続コンテキストテンプレート |
 | [AGENTS_Template.md](AGENTS_Template.md) | AI エージェントに対する作業ルール、禁止事項、参照すべき文書、変更手順を定義する文書 | 新しいプロジェクトで `AGENTS.md` として利用する AI 作業指示テンプレート |
+| [CLAUDE_Template.md](CLAUDE_Template.md) | Claude Code がプロジェクト開始時に読む指示文書のひな形 | 新しいプロジェクトで `CLAUDE.md` として利用する Claude Code 向けテンプレート |
+| [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | このリポジトリ自身の AI 作業入口 | 共通ルールと本リポジトリ固有の作業方針を定義する本体文書 |
+| [.codex/config.toml.example](.codex/config.toml.example) | Codex の移植可能なプロジェクト設定例 | 個人設定から端末固有値を除いて管理する設定例 |
+| [.claude/settings.json.example](.claude/settings.json.example) | Claude Code の共有可能な設定例 | 権限設定などを確認するための設定例 |
+| [documents/ai/AI_Working_Rules.md](documents/ai/AI_Working_Rules.md) | AI ツール間で共有する作業ルール | Codex、Claude Code などに共通するルールの原本 |
+| [documents/ai/Tool_Configuration_Guide.md](documents/ai/Tool_Configuration_Guide.md) | AI ツールの個人設定とプロジェクト設定の分け方を説明する資料 | `~/.codex/config.toml` から共有候補を抽出する際の基準を示す |
 | [documents/Test_Automation_Development_Process.md](documents/Test_Automation_Development_Process.md) | 自動テストモジュールの開発の流れと、要件、仕様、テストコード、テスト結果を段階的にレビューする観点を示す運用資料 | 自動テストモジュールを扱うプロジェクトで、開発・レビュー体制のたたき台として利用する |
 
 ## 各文書の位置づけ
@@ -85,6 +91,19 @@ README で定義した上位の目的や要件を受けて、機能一覧、シ�
 - https://developers.openai.com/codex/guides/agents-md
   - Codex が `AGENTS.md` をどのように読み、プロジェクト単位の指示として扱うかの参考。
 
+### CLAUDE.md
+
+`CLAUDE.md` は Claude Code がプロジェクト作業時に参照する指示文書です。
+`AGENTS.md` と共通 AI ルールへの導線を置き、Claude Code 固有の補足だけを記載します。
+新しいプロジェクトでは `CLAUDE_Template.md` をコピーして利用します。
+
+### AI 共通ルールとツール設定
+
+複数の AI ツールで共有する作業ルールは `documents/ai/AI_Working_Rules.md` に集約します。
+Codex の設定例は `.codex/config.toml.example`、Claude Code の設定例は `.claude/settings.json.example` に置きます。
+`~/.codex/config.toml` にある端末固有の実行ファイルパス、キャッシュパス、trust 設定、MCP 設定、秘密情報は共有設定へコピーしません。
+設定の詳細は `documents/ai/Tool_Configuration_Guide.md` を参照します。
+
 ## 推奨する使い方
 
 新しいプロジェクトへ導入する場合は、次のようにテンプレートをコピーします。
@@ -94,6 +113,7 @@ README_Template.md               -> README.md
 Project_Specification_Template.md -> Project_Specification.md
 PROJECT_CONTEXT_Template.md      -> PROJECT_CONTEXT.md
 AGENTS_Template.md               -> AGENTS.md
+CLAUDE_Template.md               -> CLAUDE.md
 ```
 
 その後、各ファイル内の `<...>` プレースホルダーや「未記入」の項目を、対象プロジェクトの内容に置き換えます。
@@ -103,7 +123,8 @@ AGENTS_Template.md               -> AGENTS.md
 1. `README.md` でプロジェクトの目的、要件、対象範囲、概要、利用方法を定義する
 2. `Project_Specification.md` に現在仕様、機能、構成、実装状況、確認状況をまとめながら実装を進める
 3. `AGENTS.md` に AI が守るべき作業ルールを定義する
-4. `PROJECT_CONTEXT.md` に現在の判断、進捗、次のアクションを記録する
+4. 必要に応じて `CLAUDE.md` と共通 AI ルールを配置する
+5. `PROJECT_CONTEXT.md` に現在の判断、進捗、次のアクションを記録する
 
 ## 自動テストモジュールの開発・レビュー体制
 
@@ -123,6 +144,9 @@ AGENTS_Template.md               -> AGENTS.md
 | 詳細な使い方、セットアップ手順、運用手順が変わった | `README.md` / セットアップ資料 |
 | AI セッション間で引き継ぐべき設計判断の履歴、進捗、未解決事項、次の作業が変わった | `PROJECT_CONTEXT.md` |
 | AI に守らせる作業ルール、禁止事項、テスト方針が変わった | `AGENTS.md` |
+| Claude Code 向けの入口や補足ルールが変わった | `CLAUDE.md` |
+| Codex / Claude Code 共通ルールが変わった | `documents/ai/AI_Working_Rules.md` |
+| AI ツールの設定例や個人設定との境界が変わった | `documents/ai/Tool_Configuration_Guide.md` / `.codex/` / `.claude/` |
 | レビュー、引き継ぎ、AI 作業で参照する URL が変わった | `Project_Specification.md` / `PROJECT_CONTEXT.md` / `AGENTS.md` |
 
 ## 運用方針
